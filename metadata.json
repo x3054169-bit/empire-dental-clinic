@@ -1,0 +1,5 @@
+{
+  "name": "Empire Dental Clinic",
+  "description": "Premium dental clinic in Indore providing advanced dental care with precision and comfort.",
+  "requestFramePermissions": ["geolocation"]
+}

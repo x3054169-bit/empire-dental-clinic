@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  /* Premium Navy & Gold Palette */
+  --color-brand-50: #f4f7fa;
+  --color-brand-100: #e9eff5;
+  --color-brand-200: #d3deeb;
+  --color-brand-300: #adc2d9;
+  --color-brand-400: #7e9cc1;
+  --color-brand-500: #5a7da8;
+  --color-brand-600: #46638a;
+  --color-brand-700: #3a5171;
+  --color-brand-800: #32445d;
+  --color-brand-900: #1a2b3c; /* Deep Navy */
+  --color-brand-950: #0f1924;
+  
+  --color-accent-50: #fdfcf6;
+  --color-accent-100: #fbf8e9;
+  --color-accent-200: #f5edc7;
+  --color-accent-300: #ebdb98;
+  --color-accent-400: #dfc264;
+  --color-accent-500: #d4a73b; /* Premium Gold */
+  --color-accent-600: #bc892e;
+  --color-accent-700: #9d6928;
+  
+  --color-teal-50: #f0fdfa;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  body {
+    @apply font-sans text-brand-900 bg-[#FCFCFD] antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+
+  section {
+    scroll-margin-top: 100px;
+  }
+}
+
+.premium-shadow {
+  box-shadow: 0 20px 50px -12px rgba(26, 43, 60, 0.08);
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-sm;
+}
+
+.section-padding {
+  @apply py-20 md:py-32 px-6 md:px-12 max-w-7xl mx-auto;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Lenis smooth scroll requirements */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
